@@ -20,7 +20,7 @@ Our architecture is comprised of very small, very lightweight bricks with a ligh
 
 ![Cortextual Architecture Diagram](https://github.com/delphornet/Cortextual/blob/master/DelphorArchitecture.jpg)
 
-The bricks themselves all have a standard design, consistent with our arhcitecture framework.
+The bricks themselves all have a standard design, consistent with our architecture framework.
 
 ![Cortextual Component Diagram](https://github.com/delphornet/Cortextual/blob/master/DelphorBrick.jpg)
 
